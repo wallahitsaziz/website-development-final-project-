@@ -9,18 +9,18 @@
 
 /* ---------- 1. DATA ---------- */
 const badges = [
-  { img: "assets/media_19.jpg", label: "Facial Hair" },
-  { img: "assets/media_20.jpg",      label: "Facial" },
-  { img: "assets/media_21.jpg",    label: "Grooming" },
-  { img: "assets/media_22.jpg",     label: "Massage" },
-  { img: "assets/media_23.jpg",    label: "Hair Spa" },
-  { img: "assets/media_24.jpg",   label: "Feet Care" }
+  { img: "media_19.jpg", label: "Facial Hair" },
+  { img: "media_20.jpg",      label: "Facial" },
+  { img: "media_21.jpg",    label: "Grooming" },
+  { img: "media_22.jpg",     label: "Massage" },
+  { img: "media_23.jpg",    label: "Hair Spa" },
+  { img: "media_24.jpg",   label: "Feet Care" }
 ];
 
 const serviceGroups = [
   {
     title: "Facial Hair Grooming",
-    img: "assets/media_25.jpg", pos: "50% 38%",
+    img: "media_25.jpg", pos: "50% 38%",
     bg: "linear-gradient(160deg,#6b3f26,#d8b48a)",
     rows: [
       ["Crown Shave", "45 min", 2000],
@@ -34,7 +34,7 @@ const serviceGroups = [
   },
   {
     title: "Hair Treatment",
-    img: "assets/media_26.jpg", pos: "65% 40%",
+    img: "media_26.jpg", pos: "65% 40%",
     bg: "linear-gradient(160deg,#3d2a22,#b98a63)",
     rows: [
       ["Crown Haircut", "60 min", 2400],
@@ -50,7 +50,7 @@ const serviceGroups = [
   },
   {
     title: "Hand and Feet Care",
-    img: "assets/media_27.jpg", pos: "50% 45%",
+    img: "media_27.jpg", pos: "50% 45%",
     bg: "linear-gradient(160deg,#4a3328,#c79b72)",
     rows: [
       ["Crown Manicure", "60 min", 1800],
@@ -63,7 +63,7 @@ const serviceGroups = [
   },
   {
     title: "Massages",
-    img: "assets/media_28.jpg", pos: "50% 60%",
+    img: "media_28.jpg", pos: "50% 60%",
     bg: "linear-gradient(160deg,#2c1f1a,#8d6445)",
     rows: [
       ["Head Massage", "30 min", 1600],
@@ -74,7 +74,7 @@ const serviceGroups = [
   },
   {
     title: "Facials",
-    img: "assets/media_29.jpg", pos: "45% 40%",
+    img: "media_29.jpg", pos: "45% 40%",
     bg: "linear-gradient(160deg,#a47a58,#efd9bf)",
     rows: [
       ["Crown Facial: Purifying / Whitening / Moisturizing", "60 min", 5500],
@@ -120,24 +120,24 @@ const testimonials = [
 
 const team = [
   { heading: "", people: [
-      { name: "Manager Name", role: "Sr. Store Manager",        img: "assets/media_30.jpg" },
-      { name: "Manager Name", role: "Assistant Store Manager",  img: "assets/media_31.jpg" } ] },
+      { name: "Manager Name", role: "Sr. Store Manager",        img: "media_30.jpg" },
+      { name: "Manager Name", role: "Assistant Store Manager",  img: "media_31.jpg" } ] },
   { heading: "Hair & Skin Artist", people: [
-      { name: "Rizwan",        img: "assets/media_32.jpg" },
-      { name: "Azharuddin",    img: "assets/media_33.jpg" },
-      { name: "Shahrukh Khan", img: "assets/media_34.jpg" },
-      { name: "Artist 1",      img: "assets/media_35.jpg" },
-      { name: "Artist 2",      img: "assets/media_36.jpg" },
-      { name: "Artist 3",      img: "assets/media_37.jpg" },
-      { name: "Artist 4",      img: "assets/media_38.jpg" },
-      { name: "Artist 5",      img: "assets/media_39.jpg" },
-      { name: "Artist 6",      img: "assets/media_40.jpg" } ] },
+      { name: "Rizwan",        img: "media_32.jpg" },
+      { name: "Azharuddin",    img: "media_33.jpg" },
+      { name: "Shahrukh Khan", img: "media_34.jpg" },
+      { name: "Artist 1",      img: "media_35.jpg" },
+      { name: "Artist 2",      img: "media_36.jpg" },
+      { name: "Artist 3",      img: "media_37.jpg" },
+      { name: "Artist 4",      img: "media_38.jpg" },
+      { name: "Artist 5",      img: "media_39.jpg" },
+      { name: "Artist 6",      img: "media_40.jpg" } ] },
   { heading: "Beauty Therapist", people: [
-      { name: "Shalu",       img: "assets/media_41.jpg" },
-      { name: "Therapist 1", img: "assets/media_42.jpg" },
-      { name: "Therapist 2", img: "assets/media_43.jpg" } ] },
+      { name: "Shalu",       img: "media_41.jpg" },
+      { name: "Therapist 1", img: "media_42.jpg" },
+      { name: "Therapist 2", img: "media_43.jpg" } ] },
   { heading: "Office Support Staff", people: [
-      { name: "Neeraj Kumar", img: "assets/media_44.jpg" } ] }
+      { name: "Neeraj Kumar", img: "media_44.jpg" } ] }
 ];
 
 /* ---------- 2. RENDER HELPERS ---------- */
